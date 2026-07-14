@@ -219,11 +219,17 @@ header{
 }
 
 .card img{
-
-    width:100%;
-    height:220px;
-    object-fit:cover;
-
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00cc66;
+    box-shadow: 0 0 20px rgba(0, 204, 102, .4);
+    
+    /* PROPRIEDADES PARA CENTRALIZAR A IMAGEM */
+    display: block; /* Transforma a imagem em um elemento de bloco */
+    margin: 0 auto; /* Centraliza o elemento de bloco horizontalmente */
+    margin-bottom: 20px; /* Adiciona um espaçamento abaixo da imagem para separar do título */
 }
 
 .card h3{
