@@ -1,0 +1,289 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+
+body {
+    background: #111;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Menu */
+
+nav {
+    padding: 20px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #00cc66;
+}
+
+/* Cabeçalho */
+
+header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.center img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00cc66;
+    box-shadow: 0 0 20px rgba(0, 204, 102, .4);
+}
+
+h1 {
+    margin-top: 20px;
+    color: #00cc66;
+    font-size: 38px;
+}
+
+h2 {
+    color: #cfcfcf;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+/* Conteúdo */
+
+main {
+    margin-top: 40px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+section h3 {
+    color: #00cc66;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+section p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Listas */
+
+.lista {
+    display: block;
+    padding-left: 20px;
+}
+
+.lista li {
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+
+footer {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 0;
+    border-top: 1px solid #333;
+    margin-top: 50px;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    transition: .3s;
+}
+
+footer a:hover {
+    transform: translateY(-5px);
+    color: #00cc66;
+}
+
+footer img {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 8px;
+}
+
+/* CONTACT CSS */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,
+textarea{
+    padding:14px;
+    border:1px solid #444;
+    border-radius:8px;
+    background:#202020;
+    color:white;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border-color:#00bfff;
+}
+
+button{
+    margin-top:10px;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#00bfff;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0099cc;
+    transform:translateY(-2px);
+}
+
+section p i{
+    color:#00bfff;
+    margin-right:8px;
+}
+
+/* PROJECT */
+
+header{
+    text-align:center;
+    margin:40px 0;
+}
+
+.projects{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+}
+
+.card{
+
+    background:#202020;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+    border:1px solid #333;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+    border-color:#00bfff;
+
+}
+
+.card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    padding:20px 20px 10px;
+    color:white;
+
+}
+
+.card p{
+
+    padding:0 20px;
+    color:#d4d4d4;
+    line-height:1.6;
+
+}
+
+.skills{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    padding:20px;
+
+}
+
+.skills span{
+
+    background:#00bfff;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+
+}
+
+.buttons{
+
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    gap:15px;
+
+}
+
+.buttons a{
+
+    flex:1;
+    text-align:center;
+    padding:12px;
+    text-decoration:none;
+    color:white;
+    background:#00bfff;
+    border-radius:8px;
+    transition:.3s;
+
+}
+
+.buttons a:hover{
+
+    background:#009acd;
+
+}
